@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>秘际 Miji</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #000;
+    --fg: #fff;
+    --dim: rgba(255,255,255,.6);
+    --line: rgba(255,255,255,.12);
+    --accent: #4ea1ff;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); }
+  body {
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+    min-height: 100vh;
+    display: flex; flex-direction: column; align-items: center;
+    padding: 80px 20px 40px;
+  }
+  .logo {
+    width: 96px; height: 96px;
+    background: radial-gradient(ellipse at center, #1a1a1a 0%, #000 60%, #ff8c42 60%, #000 65%);
+    border-radius: 22px;
+    margin-bottom: 24px;
+    box-shadow: 0 0 60px rgba(255, 140, 66, .3);
+  }
+  h1 { font-size: 42px; margin: 0 0 8px; letter-spacing: -.02em; }
+  .sub { color: var(--dim); margin: 0 0 40px; font-size: 17px; }
+  .links { display: flex; flex-direction: column; gap: 12px; width: 100%; max-width: 360px; }
+  .links a {
+    display: block; padding: 14px 18px;
+    color: var(--fg); text-decoration: none;
+    border: 1px solid var(--line); border-radius: 12px;
+    transition: border-color .15s;
+  }
+  .links a:hover { border-color: var(--accent); }
+  .links a small { color: var(--dim); display: block; margin-top: 2px; font-size: 13px; }
+  footer { color: var(--dim); margin-top: 60px; font-size: 13px; text-align: center; }
+  footer a { color: var(--dim); }
+</style>
+</head>
+<body>
+  <div class="logo" aria-hidden="true"></div>
+  <h1>秘际 Miji</h1>
+  <p class="sub">基于 sing-box 内核的本地代理 VPN 客户端</p>
+
+  <nav class="links">
+    <a href="./privacy.html">
+      隐私政策 / Privacy Policy
+      <small>不收集 / 不追踪 / 仅本地</small>
+    </a>
+    <a href="https://github.com/phant0m4o4/miji-vpn">
+      源代码 / Source
+      <small>github.com/phant0m4o4/miji-vpn</small>
+    </a>
+  </nav>
+
+  <footer>
+    iPhone · iPad · Apple Silicon Mac<br>
+    最低 iOS 18.0
+  </footer>
+</body>
+</html>
